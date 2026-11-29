@@ -1,12 +1,78 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="es">
   <head>
     <meta charset="utf-8">
-    <title></title>
+    <title>Lèu Fish</title>
+    <link rel="stylesheet" href="css/main3.css">
   </head>
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+  <h1>
+    <img src="css/assets/media/logos/logo.png" alt="Lèu Fish">
+  </h1>
+    <p class="credits">
+    Created by <strong>Nymyh</strong> - License
+    <a href="LICENSE">AGPL-3.0</a>
+    |
+    <a href="CONTENT-LICENSE">Content License</a>
+    |
+    <a href="https://github.com/Nymyh/Leu-Fish.git">GitHub Repository</a>
+    </p>
+    <hr>
+    <h2>Tor Browser</h2>
+    <p>Welcome to this guide on how to install and configure the Tor Browser, which also includes recommendations, websites, and services you can use within the Tor Browser.</p>
+
+    <strong>Before you begin!</strong>
+
+    <p>This guide is for Linux. I know that many Linux distributions already have the Tor Browser package in their repositories. If you're not sure, you can find that information by searching in your browser for “package search” along with the name of your distribution.</p>
+
+    <p>If it doesn't appear, you can use Flatpak to install it:</p>
+
+    <u>flatpak install flathub org.torproject.torbrowser-launcher</u>
+
+    <p><strong>Obviously, you need to have Flatpak installed and its repository added; you can find it by searching for “Flatpak.” in your browser. They have an installation guide.</strong></p>
+
+    <p>So? What's the point of this guide when there are so many ways to install the Tor Browser?</p>
+
+    <p>Good question. The answer is that I believe the best way to install Tor Browser is through its official website. There, they offer the latest version of the browser: Tor 15.0.25, along with its alpha version. In this case, we'll use the stable version: Tor 15.0.25.</p>
+
+    <h2>INSTALLATION</h2>
+    <p>First, you need to go to the official Tor Browser website. Here's the link:</p>
+
+    <p><u>https://download.torproject.org/</u> --- COPY AND PASTE</p>
+
+    <p>If your computer is a 32-bit x86 system with instructions specific to more modern processors, click the download arrow and select i686.</p>
+
+    <p>Now, the next step is very simple. Just unzip the file; you can place the folder wherever you like.</p>
+
+    <p>Finally, open the folder, and you're all set! Inside, you'll find the Tor Browser .desktop file, which will open the browser when you click on it. In some cases, people add the .desktop file to their application menu or desktop; that's also up to you, and it doesn't affect how the browser works.</p>
+
+    <h2>BROWSER SETTINGS</h2>
+    <p>Before you click the purple button to connect, I recommend configuring your browser. First, tap the three lines in the upper-right corner of your screen—they're the same as in Mozilla Firefox (just so you know).</p>
+
+    <p>A menu will appear, and well, since Tor Browser uses Mozilla Firefox, a lot of things are obvious. If you've never used Mozilla Firefox—which would be strange—a menu will appear, and you should look for the option that says “Settings.”</p>
+
+    <p>When you click, go to the “Privacy and Security” section—or simply “Privacy”—which is located on the left.</p>
+
+    <p>Now go to where it says: Security Level Security, and by default the current level of security is always normal, click on the option to change the level of security and put: the safest.</p>
+
+    <p>The browser will restart; this is normal. Once it restarts, go back to Settings, Privacy and Security, and where you previously enabled “Safest Mode,” you'll now see: Protection against misleading content and harmful software. Check both boxes; the third one is already checked by default, so leave it as is.</p>
+
+    <strong>The option you selected protects against malware and blocks misleading content.</strong>
+    <p>Now go back to Settings, tap “Search/Search Engine,” and change the option from DuckDuckGo to Startpage (.onion)—this change doesn't require a restart. All done!</p>
+
+    <strong>WELCOME TO TOR BROWSER!</strong>
+    <p>I'd also like to add that, if you'd like, I recommend enabling extensions and themes. NoScript will be enabled; click the three dots next to NoScript and select “Manage.” Where it says “Toolbar button,” click “Show.” This will help you when you want a page you're visiting to be able to load JavaScript.</p>
+
+    <h2>Recommendations</h2>
+    <p>If you use the Tor Browser to search for content not indexed by standard search engines, you can use Ahmia (note: I neither endorse nor recommend using the wonderful Tor technology to search for illegal or problematic content).</p>
+
+    <p>If you want to watch YouTube using the Tor Browser, I recommend Invidious, some of whose instances have .onion versions. Some websites that require an account or collect a lot of user data have community-built versions: Invidious for YouTube, SafeTwitch for Twitch, and others like them.</p>
+
+    <p>Well then...</p>
+    <strong>Thank you for reading the guide; I hope it was helpful. If I find any errors in it, I'll update it.</strong>
+    <hr>
+    <footer>
+    <a href="../../../index.html">Return to index</a>
+    </footer>
   </body>
 </html>
